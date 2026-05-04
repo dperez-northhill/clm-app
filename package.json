@@ -1,0 +1,14 @@
+{  
+  "name": "clm-app",  
+  "version": "1.0.0",  
+  "scripts": {  
+    "dev": "vite",  
+    "build": "vite build",  
+    "serve": "vite preview"  
+  },  
+  "dependencies": {},  
+  "devDependencies": {  
+    "vite": "latest",  
+    "@vitejs/plugin-vue": "latest"  
+  }  
+}
